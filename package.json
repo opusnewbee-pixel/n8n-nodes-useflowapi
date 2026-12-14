@@ -6,7 +6,7 @@
   "homepage": "https://useflowapi.com/mcp?utm_source=npm&utm_medium=n8n-node&utm_campaign=b2d-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/opusnewbee-pixel/n8n-nodes-useflowapi.git"
+    "url": "git+https://github.com/opusnewbee-pixel/n8n-nodes-useflowapi.git"
   },
   "bugs": {
     "url": "https://github.com/opusnewbee-pixel/n8n-nodes-useflowapi/issues"
