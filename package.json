@@ -1,0 +1,61 @@
+{
+  "name": "n8n-nodes-useflowapi",
+  "version": "0.1.0",
+  "description": "n8n community node for UseFlowAPI (useflowapi.com) — generate AI images and videos across 26+ models with flat USD pricing and 100% auto-refunds.",
+  "license": "MIT",
+  "homepage": "https://useflowapi.com/mcp?utm_source=npm&utm_medium=n8n-node&utm_campaign=b2d-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/opusnewbee-pixel/n8n-nodes-useflowapi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/opusnewbee-pixel/n8n-nodes-useflowapi/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "useflowapi",
+    "flowapi",
+    "ai-image-generation",
+    "ai-video-generation",
+    "happywan",
+    "seedance",
+    "nano-banana",
+    "flux",
+    "kling",
+    "veo"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/UseFlowApiApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/UseFlowApi/UseFlowApi.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": ">=1.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/copy-assets.mjs",
+    "prepack": "npm run build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
